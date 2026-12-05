@@ -3946,7 +3946,7 @@
 		(property "Reference" "RE1"
 			(at 7.5 -6.5 0)
 			(layer "F.SilkS")
-			(uuid "a9d1fb3e-960e-43db-a40c-b4e66fcb8504")
+			(uuid "974d0bb4-b10f-404f-b83f-d409939ba822")
 			(effects
 				(font
 					(size 1 1)
@@ -3954,10 +3954,10 @@
 				)
 			)
 		)
-		(property "Value" "RotaryEncoder_Switch"
-			(at 7.5 -5.5 0)
-			(layer "F.Fab")
-			(uuid "bf5fbc8d-8376-4c21-a734-f5cdd3cf82a1")
+		(property "Value" "ROTARY_ENCODER"
+			(at 7.5 10.8 0)
+			(layer "F.SilkS")
+			(uuid "be69942d-509f-48a2-acd8-0495c823c93c")
 			(effects
 				(font
 					(size 1 1)
@@ -3969,8 +3969,7 @@
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
-			(hide yes)
-			(uuid "200add6f-dafb-4ab7-afe2-4bd2575baadf")
+			(uuid "43e7bfd7-d029-40a7-b19f-b117e9fbd614")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3983,7 +3982,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "1318d646-6f5b-4917-8732-e7723bd8e12a")
+			(uuid "d8c1a0df-39e7-4bce-8809-a1754ceb2c80")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4280,7 +4279,7 @@
 			(at 0 0)
 			(size 2 2)
 			(drill 1)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.SilkS" "*.Mask")
 			(remove_unused_layers no)
 			(net "/CLK")
 			(pinfunction "A_A")
@@ -4291,7 +4290,7 @@
 			(at 0 5)
 			(size 2 2)
 			(drill 1)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.SilkS" "*.Mask")
 			(remove_unused_layers no)
 			(net "/DT")
 			(pinfunction "B_B")
@@ -4302,7 +4301,7 @@
 			(at 0 2.5)
 			(size 2 2)
 			(drill 1)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.SilkS" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
 			(pinfunction "C_C")
@@ -4329,7 +4328,7 @@
 			(at 14.5 5)
 			(size 2 2)
 			(drill 1)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.SilkS" "*.Mask")
 			(remove_unused_layers no)
 			(net "/SW")
 			(pinfunction "S1_S1")
@@ -4340,7 +4339,7 @@
 			(at 14.5 0)
 			(size 2 2)
 			(drill 1)
-			(layers "*.Cu" "*.Mask")
+			(layers "*.Cu" "*.SilkS" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
 			(pinfunction "S2_S2")
@@ -4348,15 +4347,26 @@
 			(uuid "404eafce-6956-4842-b518-f4945f3cf0bb")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Rotary_Encoder.3dshapes/RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm.step"
+		(model "C:/Users/goldi/Documents/KiCad/10.0/3dmodels/rotary-encoder-PEC11R-main/Bourns_-_PEC11R-4220F-S0024.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 7.5 -2.5 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -0 -0 90)
+			)
+		)
+		(model "C:/Users/goldi/Documents/KiCad/10.0/3dmodels/adafruit-neopixel-ring-12x-ws2812-rgb-leds-1.snapshot.1/Adafruit neopixel ring.stp"
+			(offset
+				(xyz 7.25 -2.5 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -0 -0 180)
 			)
 		)
 	)
@@ -4367,7 +4377,7 @@
 		(descr "JST PH series connector, B5B-PH-SM4-TB (http://www.jst-mfg.com/product/pdf/eng/ePH.pdf)")
 		(tags "connector JST PH vertical")
 		(property "Reference" "J1"
-			(at 0 5.45 270)
+			(at -6.1 -2.25 0)
 			(layer "B.SilkS")
 			(uuid "bc1a683a-80dc-45b4-a442-d7cfa234cf6e")
 			(effects
@@ -4378,9 +4388,9 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "JST_Header_01x05"
-			(at 0 -4.45 270)
-			(layer "B.Fab")
+		(property "Value" "ROTARY_JST_OUT"
+			(at -9.2 -0.25 0)
+			(layer "B.SilkS")
 			(uuid "f8c10af8-57d0-47f1-b782-9ec9080c1b98")
 			(effects
 				(font
@@ -4871,15 +4881,15 @@
 			(uuid "920e3b4c-8f2d-47e8-ae6d-3eef912098ab")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_JST.3dshapes/JST_PH_B5B-PH-SM4-TB_1x05-1MP_P2.00mm_Vertical.step"
+		(model "C:/Users/goldi/Documents/KiCad/10.0/3dmodels/jst-ph-serie-crimp-connectors-1.snapshot.18/stp/B5B-PH-SM4-TB.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0 4.25 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -0 -0 -0)
 			)
 		)
 	)
@@ -4890,7 +4900,7 @@
 		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
 		(property "Reference" "R1"
-			(at -0.5 -1.75 270)
+			(at -0.9 1.8 270)
 			(layer "B.SilkS")
 			(uuid "2671c8e5-8222-4cb2-89dd-05db949c6456")
 			(effects
@@ -4902,8 +4912,8 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 0 -1.65 270)
-			(layer "B.Fab")
+			(at -1.4 -1.7 270)
+			(layer "B.SilkS")
 			(uuid "17c7c9b2-7034-4522-830d-d69c0fd3cde0")
 			(effects
 				(font
@@ -5054,7 +5064,7 @@
 		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
 		(property "Reference" "R3"
-			(at 0 1.5 270)
+			(at -0.4 -2.7 270)
 			(layer "B.SilkS")
 			(uuid "926172e9-9b41-4f0c-97ea-5b9158b73143")
 			(effects
@@ -5066,8 +5076,8 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 0 -1.65 270)
-			(layer "B.Fab")
+			(at 2.4 -0.1 0)
+			(layer "B.SilkS")
 			(uuid "31460b38-c63f-4684-8ec9-3edea7c83a9d")
 			(effects
 				(font
@@ -5383,7 +5393,7 @@
 		(descr "JST PH series connector, B3B-PH-SM4-TB (http://www.jst-mfg.com/product/pdf/eng/ePH.pdf)")
 		(tags "connector JST PH vertical")
 		(property "Reference" "J2"
-			(at 0 5.45 0)
+			(at 4.3 -2.4 0)
 			(layer "B.SilkS")
 			(uuid "bfdd0ca3-a1aa-41d7-9dda-e616125ef5d0")
 			(effects
@@ -5394,9 +5404,9 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "Conn_01x04"
-			(at 0 -4.45 0)
-			(layer "B.Fab")
+		(property "Value" "LED_JST_IN"
+			(at 10.3 -0.2 0)
+			(layer "B.SilkS")
 			(uuid "9335c509-32f4-424b-b7de-b19389c79a60")
 			(effects
 				(font
@@ -5803,7 +5813,7 @@
 		(pad "1" smd roundrect
 			(at -2 -0.5 180)
 			(size 1 5.5)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask" "F.SilkS" "B.Paste")
 			(roundrect_rratio 0.25)
 			(net "/LED_DATA_IN")
 			(pinfunction "Pin_1_1")
@@ -5813,7 +5823,7 @@
 		(pad "2" smd roundrect
 			(at 0 -0.5 180)
 			(size 1 5.5)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask" "F.SilkS" "B.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
 			(pinfunction "Pin_2_2")
@@ -5823,7 +5833,7 @@
 		(pad "3" smd roundrect
 			(at 2 -0.5 180)
 			(size 1 5.5)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask" "F.SilkS" "B.Paste")
 			(roundrect_rratio 0.25)
 			(net "VDD")
 			(pinfunction "Pin_3_3")
@@ -5845,15 +5855,15 @@
 			(uuid "d2a83fba-d127-4ee6-b2d2-73760c3437a5")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_JST.3dshapes/JST_PH_B3B-PH-SM4-TB_1x03-1MP_P2.00mm_Vertical.step"
+		(model "C:/Users/goldi/Documents/KiCad/10.0/3dmodels/jst-ph-serie-crimp-connectors-1.snapshot.18/stp/B3B-PH-SM4-TB.stp"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0 4.25 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -0 -0 -0)
 			)
 		)
 	)
@@ -5864,7 +5874,7 @@
 		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
 		(property "Reference" "R2"
-			(at 0 2 90)
+			(at 1.9 1.75 90)
 			(layer "B.SilkS")
 			(uuid "ea23992d-b283-477b-bff7-2b89c3309ea9")
 			(effects
@@ -5877,7 +5887,7 @@
 		)
 		(property "Value" "10k"
 			(at 0 -1.65 90)
-			(layer "B.Fab")
+			(layer "B.SilkS")
 			(uuid "adb7e959-063c-46f5-9e2b-ae5f2cbb21de")
 			(effects
 				(font

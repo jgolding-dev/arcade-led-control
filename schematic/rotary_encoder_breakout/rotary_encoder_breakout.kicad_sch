@@ -2172,7 +2172,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "JST_Header_01x05"
+		(property "Value" "ROTARY_JST_OUT"
 			(at 217.17 96.5201 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2419,7 +2419,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Conn_01x04"
+		(property "Value" "LED_JST_IN"
 			(at 121.92 69.8501 0)
 			(show_name no)
 			(do_not_autoplace no)
