@@ -39,9 +39,9 @@
         "other_text_thickness": 0.15,
         "other_text_upright": false,
         "pads": {
-          "drill": 0.0,
-          "height": 5.5,
-          "width": 1.0
+          "drill": 1.016,
+          "height": 1.778,
+          "width": 1.778
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
@@ -590,11 +590,15 @@
       },
       {
         "netclass": "LED_DATA",
-        "pattern": "/LED_DATA_IN"
+        "pattern": "/.*_(DATA_IN|DIN)"
       },
       {
         "netclass": "SWITCH_SIGNAL",
         "pattern": "/(SW|DT|CLK)"
+      },
+      {
+        "netclass": "Default",
+        "pattern": ""
       }
     ]
   },
@@ -602,7 +606,7 @@
     "last_paths": {
       "idf": "",
       "netlist": "./",
-      "plot": "plot/no_holes",
+      "plot": "plot/with_holes",
       "specctra_dsn": "",
       "vrml": ""
     },

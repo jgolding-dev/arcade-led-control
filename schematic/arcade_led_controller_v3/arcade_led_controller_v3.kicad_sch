@@ -5230,7 +5230,7 @@
 	)
 	(wire
 		(pts
-			(xy 123.19 39.37) (xy 123.19 46.99)
+			(xy 123.19 15.24) (xy 123.19 46.99)
 		)
 		(stroke
 			(width 0)
@@ -6587,16 +6587,6 @@
 			(type default)
 		)
 		(uuid "c4fb1cdd-4a2b-4446-a3e5-392148d0d909")
-	)
-	(wire
-		(pts
-			(xy 123.19 15.24) (xy 123.19 31.75)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c696fb25-54b1-45db-bf74-96badf1cfeed")
 	)
 	(wire
 		(pts
@@ -8740,7 +8730,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "256c8051-a38f-4bc4-9bd4-21af5db5435e")
-		(property "Reference" "R24"
+		(property "Reference" "R23"
 			(at 178.054 46.482 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8805,7 +8795,7 @@
 		(instances
 			(project "arcade_led_controller_v3"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
-					(reference "R24")
+					(reference "R23")
 					(unit 1)
 				)
 			)
@@ -9616,7 +9606,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "39e570b6-d4d1-40f3-a958-6dd60b5f00ff")
-		(property "Reference" "R25"
+		(property "Reference" "R24"
 			(at 201.422 96.266 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9681,7 +9671,7 @@
 		(instances
 			(project "arcade_led_controller_v3"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
-					(reference "R25")
+					(reference "R24")
 					(unit 1)
 				)
 			)
@@ -15081,7 +15071,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "db382c05-9509-4d45-bff4-af35d5bcac36")
-		(property "Reference" "R23"
+		(property "Reference" "R22"
 			(at 164.084 31.242 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15146,7 +15136,7 @@
 		(instances
 			(project "arcade_led_controller_v3"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
-					(reference "R23")
+					(reference "R22")
 					(unit 1)
 				)
 			)
@@ -16049,89 +16039,6 @@
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "U2")
 					(unit 2)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 123.19 35.56 0)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "efe05f17-0406-4698-abb3-95f70b1a3311")
-		(property "Reference" "R22"
-			(at 121.158 32.512 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "330Ω"
-			(at 124.46 34.798 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 121.412 35.56 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 123.19 35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 123.19 35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9ba45cdc-3e68-4893-85e5-1d63aa01a5a2")
-		)
-		(pin "2"
-			(uuid "7d7ca823-15c6-4c36-bcc4-0bf6efbba7f6")
-		)
-		(instances
-			(project "arcade_led_controller_v3"
-				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
-					(reference "R22")
-					(unit 1)
 				)
 			)
 		)

@@ -733,7 +733,7 @@
     "last_paths": {
       "idf": "",
       "netlist": "./",
-      "plot": "plot/no_holes",
+      "plot": "plot/with_holes",
       "specctra_dsn": "",
       "vrml": ""
     },
