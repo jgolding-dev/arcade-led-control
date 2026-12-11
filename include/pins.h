@@ -58,6 +58,9 @@ public:
     pinMode(PLAYER2_BUTTONS_DATA_PIN, OUTPUT);
     pinMode(PLAYER2_JOY_DATA_PIN, OUTPUT);
 
+    // Volume knob
+    pinMode(ROTARY_LED_DATA_PIN, OUTPUT);
+
     // Joystick Modes
     pinMode(P1_LS_MODE_PIN, OUTPUT);
     pinMode(P1_DP_MODE_PIN, OUTPUT);
@@ -80,6 +83,7 @@ public:
     pinMode(ROTARY_SW_PIN, INPUT_PULLUP);
     pinMode(ROTARY_DT_PIN, INPUT_PULLUP);
     pinMode(ROTARY_CLK_PIN, INPUT_PULLUP);
+    pinMode(PWR_LED_SIGNAL, INPUT_PULLUP);
   }
 };
 
