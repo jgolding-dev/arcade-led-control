@@ -5530,16 +5530,6 @@
 	)
 	(wire
 		(pts
-			(xy 208.28 93.98) (xy 209.55 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4e750c65-5ebe-4904-8010-eb24a51fa09f")
-	)
-	(wire
-		(pts
 			(xy 165.1 125.73) (xy 165.1 119.38)
 		)
 		(stroke
@@ -5707,6 +5697,16 @@
 			(type default)
 		)
 		(uuid "5e087488-b81b-4d55-a91d-95a67243d59b")
+	)
+	(wire
+		(pts
+			(xy 198.12 93.98) (xy 200.66 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5e1ead46-3888-46fe-8426-47d9acd0f825")
 	)
 	(wire
 		(pts
@@ -6000,7 +6000,7 @@
 	)
 	(wire
 		(pts
-			(xy 209.55 93.98) (xy 209.55 96.52)
+			(xy 208.28 96.52) (xy 209.55 96.52)
 		)
 		(stroke
 			(width 0)
@@ -6227,6 +6227,16 @@
 			(type default)
 		)
 		(uuid "9f57bbaa-4fbf-419f-83e2-b7e19f1e6292")
+	)
+	(wire
+		(pts
+			(xy 208.28 96.52) (xy 208.28 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a2be52ed-1501-41b8-8708-53eea34aa29a")
 	)
 	(wire
 		(pts
@@ -6840,16 +6850,6 @@
 	)
 	(wire
 		(pts
-			(xy 198.12 93.98) (xy 200.66 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ed3536a9-31fd-4a6b-bbba-2f1f966610f7")
-	)
-	(wire
-		(pts
 			(xy 144.78 40.64) (xy 144.78 17.78)
 		)
 		(stroke
@@ -7339,7 +7339,7 @@
 		(uuid "69bf8607-7064-4244-8e45-3b64c18c4969")
 	)
 	(label "P_LED+"
-		(at 209.55 93.98 0)
+		(at 208.28 96.52 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7537,6 +7537,16 @@
 			(justify left bottom)
 		)
 		(uuid "a2d02765-6c62-445b-a30d-29679572c87c")
+	)
+	(label "P_LED+_CURR_LIM"
+		(at 198.12 93.98 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a795e994-e7e9-4cd4-93c8-8d64728043d5")
 	)
 	(label "ROTARY_DT"
 		(at 173.99 198.12 90)
@@ -8023,7 +8033,7 @@
 				)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "0.1μF (100nF)"
 			(at 206.121 62.357 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14924,7 +14934,7 @@
 				)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "0.1μF (100nF)"
 			(at 42.164 59.69 90)
 			(show_name no)
 			(do_not_autoplace no)

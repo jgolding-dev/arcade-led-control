@@ -11378,7 +11378,7 @@
 				)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "0.1μF"
 			(at 206.121 62.357 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23182,7 +23182,7 @@
 				)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "0.1μF"
 			(at 58.674 60.96 90)
 			(show_name no)
 			(do_not_autoplace no)

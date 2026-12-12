@@ -520,21 +520,6 @@
         "diff_pair_width": 0.2,
         "microvia_diameter": 0.3,
         "microvia_drill": 0.1,
-        "name": "+12V",
-        "pcb_color": "rgb(255, 153, 0)",
-        "priority": 3,
-        "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 1.0,
-        "tuning_profile": "",
-        "via_diameter": 0.6,
-        "via_drill": 0.4
-      },
-      {
-        "clearance": 0.2,
-        "diff_pair_gap": 0.25,
-        "diff_pair_width": 0.2,
-        "microvia_diameter": 0.3,
-        "microvia_drill": 0.1,
         "name": "+3.3V",
         "pcb_color": "rgb(132, 0, 0)",
         "priority": 0,
@@ -655,6 +640,21 @@
         "diff_pair_width": 0.2,
         "microvia_diameter": 0.3,
         "microvia_drill": 0.1,
+        "name": "PC_Power_Signal",
+        "pcb_color": "rgb(255, 153, 0)",
+        "priority": 3,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 1.0,
+        "tuning_profile": "",
+        "via_diameter": 0.6,
+        "via_drill": 0.4
+      },
+      {
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
         "name": "Rotary_Signal",
         "pcb_color": "rgb(255, 255, 0)",
         "priority": 2,
@@ -692,7 +692,7 @@
         "pattern": "/?[0-9](ŌĒ|OE)(\\([0-9]\\))?"
       },
       {
-        "netclass": "+12V",
+        "netclass": "PC_Power_Signal",
         "pattern": "/?([A-Z0-9]+_)*\\+12V(_[0-9])?"
       },
       {
@@ -722,6 +722,10 @@
       {
         "netclass": "+3.3V",
         "pattern": "/([A-Z0-9]+_)*(VSS|3V3)(_[A-Z0-9]+)*"
+      },
+      {
+        "netclass": "PC_Power_Signal",
+        "pattern": "/P_LED.*"
       }
     ]
   },

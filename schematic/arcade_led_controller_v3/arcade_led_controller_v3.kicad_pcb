@@ -693,18 +693,6 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "connector/SMD_single_row_plus_mounting_pad"
-			(at 0 0 90)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "f171bdc6-aec1-4eb6-9293-77c509e44b0e")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/1996643f-70e3-44c9-92b2-73af919618be")
 		(sheetname "/")
@@ -1725,18 +1713,6 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KiLib_Generator" "connector/SMD_single_row_plus_mounting_pad"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "34d5d1a2-80dd-4cde-8ad3-f1cf15119850")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
 				)
 			)
 		)
@@ -3220,18 +3196,6 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 90)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "02ddc621-7edc-4626-8590-2f0a76a6d609")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property ki_fp_filters "R_*")
 		(path "/39e570b6-d4d1-40f3-a958-6dd60b5f00ff")
 		(sheetname "/")
@@ -3311,7 +3275,7 @@
 			(size 1.2 1.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.208333)
-			(net "Net-(R25-Pad2)")
+			(net "/P_LED+_CURR_LIM")
 			(pintype "passive")
 			(uuid "b80ecd83-58cc-4701-bbb5-f6d4dcd5963e")
 		)
@@ -3375,18 +3339,6 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KiLib_Generator" "connector/SMD_single_row_plus_mounting_pad"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "e472e7d1-57a4-42d8-9181-50774b437d90")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
 				)
 			)
 		)
@@ -4223,18 +4175,6 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "connector/SMD_single_row_plus_mounting_pad"
-			(at 0 0 180)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "c4dc391c-ebb0-4f4d-b522-09f4e6b64bea")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/fdeeb683-6808-478c-8cf7-ccf11b599401")
 		(sheetname "/")
@@ -4674,18 +4614,6 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KiLib_Generator" "connector/SMD_single_row_plus_mounting_pad"
-			(at 0 0 180)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "7070131b-b2b6-424f-8475-28417eeb695a")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
 				)
 			)
 		)
@@ -7145,18 +7073,6 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "connector/SMD_single_row_plus_mounting_pad"
-			(at 0 0 90)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "a959d2c0-55c4-4624-94a0-8245ba9b8cd2")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/d2d43995-1320-4352-a6c6-81ca8b085d7e")
 		(sheetname "/")
@@ -7847,18 +7763,6 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KiLib_Generator" "connector/SMD_single_row_plus_mounting_pad"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "a8054e60-a36e-441a-9abf-dd7ac555c585")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
 				)
 			)
 		)
@@ -8809,7 +8713,7 @@
 				)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "0.1μF (100nF)"
 			(at 0 1.68 90)
 			(layer "F.Fab")
 			(uuid "bf90cbc2-0f24-40c8-a39d-82a899eae436")
@@ -8985,18 +8889,6 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KiLib_Generator" "connector/SMD_single_row_plus_mounting_pad"
-			(at 0 0 180)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "68ef624e-a6c1-4970-977c-b312525a0bb9")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
 				)
 			)
 		)
@@ -10414,18 +10306,6 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "connector/pin_header_socket"
-			(at 0 0 90)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "eb31e297-9923-4e68-a1b3-599334d23234")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/c2dbd889-e12b-4f77-886b-8564c9a5beb6")
 		(sheetname "/")
@@ -11631,18 +11511,6 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KiLib_Generator" "connector/pin_header_socket"
-			(at 0 0 90)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "07a967dc-90f6-4631-b41c-57c1c98479bf")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
 				)
 			)
 		)
@@ -13973,7 +13841,7 @@
 				)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "0.1μF (100nF)"
 			(at 0 1.68 90)
 			(layer "F.Fab")
 			(uuid "34f76343-0314-4575-b9d1-f518c2378e2d")
@@ -14149,18 +14017,6 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KiLib_Generator" "connector/SMD_single_row_plus_mounting_pad"
-			(at 0 0 180)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "70ca02ca-b431-4be0-9ffe-1af9d8bbb96f")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
 				)
 			)
 		)
@@ -15890,18 +15746,6 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "connector/SMD_single_row_plus_mounting_pad"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "6cdd3b80-a491-40b0-8bcc-1405e138ccdf")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property ki_fp_filters "TerminalBlock*:*")
 		(path "/8d884b7b-80fe-4213-8178-f86fb3ed9126")
 		(sheetname "/")
@@ -16490,18 +16334,6 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "package/gullwing"
-			(at 0 0 180)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "462a5f4a-0722-4517-9346-9ec8350b97bf")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property ki_fp_filters "*SSOP*4.4x2.6mm*P1.27mm*")
 		(path "/0801e1c0-37c7-4b1f-892b-d01ed45434f7")
 		(sheetname "/")
@@ -16734,7 +16566,7 @@
 			(size 1.65 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(R25-Pad2)")
+			(net "/P_LED+_CURR_LIM")
 			(pintype "passive")
 			(uuid "a271a86f-677b-460f-9cbb-d9e79318c51a")
 		)
