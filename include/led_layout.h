@@ -6,19 +6,22 @@
 // -------- LED Chip Types -------- //
 #define ACCENT_LED_TYPE                   WS2811
 #define ACTION_BUTTONS_LED_TYPE           WS2812B
-#define JOY_LED_TYPE                 WS2812B
+#define JOY_LED_TYPE                      WS2812B
 #define OPTIONS_BUTTONS_LED_TYPE          WS2812B
+#define VOLUME_LED_TYPE                   WS2812B
 
 // -------- LED Color Order -------- //
 #define ACCENT_LED_COLOR_ORDER            GRB
 #define ACTION_BUTTONS_LED_COLOR_ORDER    GRB
-#define JOY_LED_COLOR_ORDER          GRB
+#define JOY_LED_COLOR_ORDER               GRB
 #define OPTIONS_BUTTONS_LED_COLOR_ORDER   GRB
+#define VOLUME_LED_COLOR_ORDER            GRB
 
 // -------- LED Counts Per Button -------- //
 const uint8_t ACTION_BTN_LED_COUNT          = 4; // Each action button has 4 LEDs
 const uint8_t OPTIONS_BTN_LED_COUNT         = 1;
 const uint8_t JOY_DIRECTION_LED_COUNT       = 4;
+const uint8_t VOLUME_LED_COUNT              = 12;
 
 // -------- Buttons Counts (Per Zone) -------- //
 const uint8_t ACTION_BTN_COUNT              = 8;
