@@ -20,6 +20,7 @@ const int MASTER_BRIGHTNESS_LIST[] = {
 
 AnimationController::AnimationController(unsigned long idleTimeoutMs)
   : _idleTimeoutMs(idleTimeoutMs),
+    _volumeIndicator(BRIGHTNESS_MAX),
     _player1(BRIGHTNESS_MAX),
     _player2(BRIGHTNESS_MAX),
     _options(BRIGHTNESS_MAX),
@@ -42,6 +43,8 @@ void AnimationController::setup() {
   for (uint8_t i = 0; i < ZONE_COUNT; i++) {
     _zones[i]->setup();
   }
+  _volumeIndicator.setup();
+  _volumeIndicator.setAllLEDs(RGB_CYAN);
 
   if (_currentZone == FULL) {
     _zones[FULL]->setAnimationType(_zones[FULL]->currentAnimation);
@@ -49,6 +52,32 @@ void AnimationController::setup() {
   else {
     _resumeSubZones();
   }
+}
+
+/**
+ * Advances to the next frame of the currently selected animation for each zone
+ */
+void AnimationController::processAnimations() {
+  if (_zones[_currentZone]->isZoneSwitchActive() && (millis() - _zoneSwitchAnimationStartTime) >= ZONE_SWITCH_TIMEOUT_MS) {
+    _endZoneSwitch(_currentZone);
+  }
+
+  switch (_currentZone) {
+    case FULL:
+      _zones[FULL]->process();
+      break;
+    // case CONTROL_PANEL:
+    //   _zones[CONTROL_PANEL]->process();
+    //   _zones[ACCENT]->process();
+    //   break;
+    default:
+      // Move or copy target zones to a proper subZones array
+      for (uint8_t i = FULL + 1; i != FULL; i = (i+1) % ZONE_COUNT) {
+        _zones[i]->process();
+      }
+      break;
+  }
+  _volumeIndicator.update();
 }
 
 /**
@@ -164,31 +193,6 @@ void AnimationController::setIdle(bool isIdle) {
       break;
   }
   _idleStatus = isIdle;
-}
-
-/**
- * Advances to the next frame of the currently selected animation for each zone
- */
-void AnimationController::processAnimations() {
-  if (_zones[_currentZone]->isZoneSwitchActive() && (millis() - _zoneSwitchAnimationStartTime) >= ZONE_SWITCH_TIMEOUT_MS) {
-    _endZoneSwitch(_currentZone);
-  }
-
-  switch (_currentZone) {
-    case FULL:
-      _zones[FULL]->process();
-      break;
-    // case CONTROL_PANEL:
-    //   _zones[CONTROL_PANEL]->process();
-    //   _zones[ACCENT]->process();
-    //   break;
-    default:
-      // Move or copy target zones to a proper subZones array
-      for (uint8_t i = FULL + 1; i != FULL; i = (i+1) % ZONE_COUNT) {
-        _zones[i]->process();
-      }
-      break;
-  }
 }
 
 /**

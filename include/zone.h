@@ -5,10 +5,8 @@
 #include <pins.h>
 #include <led_layout.h>
 #include <input_protocol.h>
-#include <brightness_levels.h>
 #include <fastled_config.h>
 #include <FastLED.h>
-#include <string.h>
 
 // -------- Animation Data Structures -------- //
 

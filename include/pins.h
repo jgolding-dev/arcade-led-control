@@ -7,7 +7,7 @@
 
 #define ACCENT_DATA_PIN                   18
 #define OPTIONS_BUTTONS_DATA_PIN          17
-#define ROTARY_LED_DATA_PIN               16
+#define VOLUME_RING_LED_PIN               16
 
 #define PLAYER1_BUTTONS_DATA_PIN          28
 #define PLAYER1_JOY_DATA_PIN              27
@@ -59,7 +59,7 @@ public:
     pinMode(PLAYER2_JOY_DATA_PIN, OUTPUT);
 
     // Volume knob
-    pinMode(ROTARY_LED_DATA_PIN, OUTPUT);
+    pinMode(VOLUME_RING_LED_PIN, OUTPUT);
 
     // Joystick Modes
     pinMode(P1_LS_MODE_PIN, OUTPUT);
