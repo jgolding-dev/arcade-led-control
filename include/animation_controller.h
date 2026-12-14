@@ -3,6 +3,7 @@
 
 #include <brightness_levels.h>
 #include <zone.h>
+#include <volume_indicator.h>
 
 const unsigned long ZONE_SWITCH_TIMEOUT_MS = 3UL * 1000UL + 500UL; // 3.5 seconds
 
@@ -37,6 +38,9 @@ class AnimationController {
         Player2 _player2;
         Options _options;
         Accent _accent;
+
+        // Volume Inidcator
+        VolumeIndicator _volumeIndicator;
 
         // Pointer table for iteration
         static constexpr uint8_t ZONE_COUNT = 4;
