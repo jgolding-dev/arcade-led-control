@@ -606,7 +606,7 @@
     "last_paths": {
       "idf": "",
       "netlist": "./",
-      "plot": "plot/with_holes",
+      "plot": "plot/no_holes",
       "specctra_dsn": "",
       "vrml": ""
     },
