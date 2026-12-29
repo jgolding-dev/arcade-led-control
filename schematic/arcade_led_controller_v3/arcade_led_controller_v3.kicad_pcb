@@ -484,7 +484,7 @@
 			(uuid "ecf6070f-6fbd-4e4c-a6fb-25076f3d20b9")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23.step"
+		(model "${KIPRJMOD}/assets/3d_models/IC/SOT-23.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -1073,7 +1073,7 @@
 			(uuid "b6b8f4e1-1764-4bb7-baf9-44378643d28a")
 		)
 		(embedded_fonts no)
-		(model "C:/Users/goldi/Documents/KiCad/10.0/3dmodels/jst-ph-serie-crimp-connectors-1.snapshot.18/stp/B2B-PH-SM4-TB.stp"
+		(model "${KIPRJMOD}/assets/3d_models/Sockets/B2B-PH-SM4-TB.stp"
 			(offset
 				(xyz 0 4.25 0)
 			)
@@ -1507,7 +1507,7 @@
 			(uuid "9b4a23f5-f713-44bf-9a80-849e5bd40a55")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Package_SO.3dshapes/SOIC-14_3.9x8.7mm_P1.27mm.step"
+		(model "${KIPRJMOD}/assets/3d_models/IC/SOIC-14_3.9x8.7mm_P1.27mm.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -2117,7 +2117,7 @@
 			(uuid "11462baa-5524-469d-b5af-1d5e53110f05")
 		)
 		(embedded_fonts no)
-		(model "C:/Users/goldi/Documents/KiCad/10.0/3dmodels/jst-ph-serie-crimp-connectors-1.snapshot.18/stp/B3B-PH-SM4-TB.stp"
+		(model "${KIPRJMOD}/assets/3d_models/Sockets/B3B-PH-SM4-TB.stp"
 			(offset
 				(xyz 0 4.25 0)
 			)
@@ -2430,7 +2430,7 @@
 		(descr "SOT, 3 Pin (JEDEC TO-236 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=TO-236)")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "Q8"
-			(at 1.7375 -1.6 180)
+			(at 1.7375 -1.6 0)
 			(layer "F.SilkS")
 			(uuid "ee950607-6f9d-4369-bd1a-4adce5867f55")
 			(effects
@@ -2781,7 +2781,7 @@
 			(uuid "7f769569-ab42-4fdc-9bfc-9c8adb1e6579")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23.step"
+		(model "${KIPRJMOD}/assets/3d_models/IC/SOT-23.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -3743,7 +3743,7 @@
 			(uuid "308e29c5-d841-411f-9fba-a1c008b258c2")
 		)
 		(embedded_fonts no)
-		(model "C:/Users/goldi/Documents/KiCad/10.0/3dmodels/jst-ph-serie-crimp-connectors-1.snapshot.18/stp/B3B-PH-SM4-TB.stp"
+		(model "${KIPRJMOD}/assets/3d_models/Sockets/B3B-PH-SM4-TB.stp"
 			(offset
 				(xyz 0 4.25 0)
 			)
@@ -4113,7 +4113,7 @@
 			(uuid "f89509fd-68a7-4fb3-a5b9-e59f42b5027d")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23.step"
+		(model "${KIPRJMOD}/assets/3d_models/IC/SOT-23.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -4555,7 +4555,7 @@
 			(uuid "3fca733e-43d0-4ab7-9a1f-8ca7544cd66f")
 		)
 		(embedded_fonts no)
-		(model "C:/Users/goldi/Documents/KiCad/10.0/3dmodels/jst-ph-serie-crimp-connectors-1.snapshot.18/stp/B2B-PH-SM4-TB.stp"
+		(model "${KIPRJMOD}/assets/3d_models/Sockets/B2B-PH-SM4-TB.stp"
 			(offset
 				(xyz 0 4.25 0)
 			)
@@ -5039,7 +5039,7 @@
 			(uuid "e185de62-3386-4e30-be31-b985e1baeb85")
 		)
 		(embedded_fonts no)
-		(model "C:/Users/goldi/Documents/KiCad/10.0/3dmodels/jst-ph-serie-crimp-connectors-1.snapshot.18/stp/B4B-PH-SM4-TB.stp"
+		(model "${KIPRJMOD}/assets/3d_models/Sockets/B4B-PH-SM4-TB.stp"
 			(offset
 				(xyz 0 4.25 0)
 			)
@@ -5158,7 +5158,7 @@
 		(descr "SOT, 3 Pin (JEDEC TO-236 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=TO-236)")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "Q4"
-			(at 2.4375 -1.4 180)
+			(at 2.4375 -1.4 0)
 			(layer "F.SilkS")
 			(uuid "54b997cb-f740-4c24-89c8-719d11913468")
 			(effects
@@ -5509,7 +5509,7 @@
 			(uuid "1f4b446b-7c65-46f8-9824-837dbeb65b2e")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23.step"
+		(model "${KIPRJMOD}/assets/3d_models/IC/SOT-23.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -6641,7 +6641,7 @@
 			(uuid "3ca95f3a-0364-4fa2-a288-637c92c48300")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23.step"
+		(model "${KIPRJMOD}/assets/3d_models/IC/SOT-23.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -7011,7 +7011,7 @@
 			(uuid "0cda6c36-86e8-4da2-b44c-b30bea06dafc")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23.step"
+		(model "${KIPRJMOD}/assets/3d_models/IC/SOT-23.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -7558,7 +7558,7 @@
 			(uuid "3d4ae140-c937-4ef2-93ef-5001766e4f5c")
 		)
 		(embedded_fonts no)
-		(model "C:/Users/goldi/Documents/KiCad/10.0/3dmodels/jst-ph-serie-crimp-connectors-1.snapshot.18/stp/B7B-PH-SM4-TB.stp"
+		(model "${KIPRJMOD}/assets/3d_models/Sockets/B7B-PH-SM4-TB.stp"
 			(offset
 				(xyz 0 4.25 0)
 			)
@@ -8146,7 +8146,7 @@
 			(uuid "82d93405-a8f8-4ef4-95dc-c1e8f3e069a8")
 		)
 		(embedded_fonts no)
-		(model "C:/Users/goldi/Documents/KiCad/10.0/3dmodels/jst-ph-serie-crimp-connectors-1.snapshot.18/stp/B2B-PH-SM4-TB.stp"
+		(model "${KIPRJMOD}/assets/3d_models/Sockets/B2B-PH-SM4-TB.stp"
 			(offset
 				(xyz 0 4.25 0)
 			)
@@ -9272,7 +9272,7 @@
 			(uuid "fabc2e84-e0be-4d0f-8699-236d99132667")
 		)
 		(embedded_fonts no)
-		(model "C:/Users/goldi/Documents/KiCad/10.0/3dmodels/jst-ph-serie-crimp-connectors-1.snapshot.18/stp/B2B-PH-SM4-TB.stp"
+		(model "${KIPRJMOD}/assets/3d_models/Sockets/B2B-PH-SM4-TB.stp"
 			(offset
 				(xyz 0 4.25 0)
 			)
@@ -9806,7 +9806,7 @@
 			(uuid "88f4699a-a8f3-4337-8d55-32dd2de66b60")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Package_SO.3dshapes/SOIC-14_3.9x8.7mm_P1.27mm.step"
+		(model "${KIPRJMOD}/assets/3d_models/IC/SOIC-14_3.9x8.7mm_P1.27mm.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -11452,7 +11452,7 @@
 			(uuid "8e7c1329-3814-4ce8-a0cb-de61c27b692d")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_PinSocket_2.54mm.3dshapes/PinSocket_1x20_P2.54mm_Vertical_SMD_Pin1Left.step"
+		(model "${KIPRJMOD}/assets/3d_models/Sockets/PinSocket_1x20_P2.54mm_Vertical_SMD_Pin1Left.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -12660,7 +12660,7 @@
 			(uuid "3b9c760f-8f05-4268-8894-584275f4b785")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_PinSocket_2.54mm.3dshapes/PinSocket_1x20_P2.54mm_Vertical_SMD_Pin1Left.step"
+		(model "${KIPRJMOD}/assets/3d_models/Sockets/PinSocket_1x20_P2.54mm_Vertical_SMD_Pin1Left.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -14317,7 +14317,7 @@
 			(uuid "87821f37-d3dc-4af0-ba17-6bbd7852ab71")
 		)
 		(embedded_fonts no)
-		(model "C:/Users/goldi/Documents/KiCad/10.0/3dmodels/jst-ph-serie-crimp-connectors-1.snapshot.18/stp/B5B-PH-SM4-TB.stp"
+		(model "${KIPRJMOD}/assets/3d_models/Sockets/B5B-PH-SM4-TB.stp"
 			(offset
 				(xyz 0 4.25 0)
 			)
@@ -14687,7 +14687,7 @@
 			(uuid "b37350fe-023a-415c-b056-24089734b387")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23.step"
+		(model "${KIPRJMOD}/assets/3d_models/IC/SOT-23.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -15538,7 +15538,7 @@
 			(uuid "4f43f3a9-24d5-4e18-84e4-17fad6168b2f")
 		)
 		(embedded_fonts no)
-		(model "C:/Users/goldi/Documents/KiCad/10.0/3dmodels/Terminal_Block_Pluggable_3.81mm/15EDGVC-3.81-02P-14-00AH.STEP"
+		(model "${KIPRJMOD}/assets/3d_models/Sockets/15EDGVC-3.81-02P-14-00AH.STEP"
 			(offset
 				(xyz -2.3 3 0)
 			)
@@ -15980,7 +15980,7 @@
 			(uuid "73fb3dd8-d58f-4e16-b2fd-182f80ee2b09")
 		)
 		(embedded_fonts no)
-		(model "C:/Users/goldi/Documents/KiCad/10.0/3dmodels/jst-ph-serie-crimp-connectors-1.snapshot.18/stp/B2B-PH-SM4-TB.stp"
+		(model "${KIPRJMOD}/assets/3d_models/Sockets/B2B-PH-SM4-TB.stp"
 			(offset
 				(xyz 0 4.25 0)
 			)
@@ -18710,6 +18710,38 @@
 		(uuid "f442f266-c077-4f2e-a533-795af55608d5")
 	)
 	(segment
+		(start 181.537951 116.847951)
+		(end 186.452049 116.847951)
+		(width 1)
+		(layer "F.Cu")
+		(net "/P_LED+_CURR_LIM")
+		(uuid "460d6301-dd05-4cc8-a500-02a1b3c9f577")
+	)
+	(segment
+		(start 186.5 116.8)
+		(end 186.5 115.2)
+		(width 1)
+		(layer "F.Cu")
+		(net "/P_LED+_CURR_LIM")
+		(uuid "53bfc101-284b-4378-b2a1-f63fb38b178c")
+	)
+	(segment
+		(start 181.525 116.835)
+		(end 181.537951 116.847951)
+		(width 1)
+		(layer "F.Cu")
+		(net "/P_LED+_CURR_LIM")
+		(uuid "713339b0-e32a-416d-8eae-daff9aaea80c")
+	)
+	(segment
+		(start 186.452049 116.847951)
+		(end 186.5 116.8)
+		(width 1)
+		(layer "F.Cu")
+		(net "/P_LED+_CURR_LIM")
+		(uuid "f2b351ae-f640-41a7-b7e1-3919183ccb73")
+	)
+	(segment
 		(start 155.3 73.9)
 		(end 155.3 70)
 		(width 0.75)
@@ -19932,38 +19964,6 @@
 		(layer "F.Cu")
 		(net "/P1_RS_GP")
 		(uuid "d9c1b5d7-e4b6-4e6e-901c-e4439acc0e7c")
-	)
-	(segment
-		(start 181.537951 116.847951)
-		(end 186.452049 116.847951)
-		(width 1)
-		(layer "F.Cu")
-		(net "Net-(R24-Pad2)")
-		(uuid "460d6301-dd05-4cc8-a500-02a1b3c9f577")
-	)
-	(segment
-		(start 186.5 116.8)
-		(end 186.5 115.2)
-		(width 1)
-		(layer "F.Cu")
-		(net "Net-(R24-Pad2)")
-		(uuid "53bfc101-284b-4378-b2a1-f63fb38b178c")
-	)
-	(segment
-		(start 181.525 116.835)
-		(end 181.537951 116.847951)
-		(width 1)
-		(layer "F.Cu")
-		(net "Net-(R24-Pad2)")
-		(uuid "713339b0-e32a-416d-8eae-daff9aaea80c")
-	)
-	(segment
-		(start 186.452049 116.847951)
-		(end 186.5 116.8)
-		(width 1)
-		(layer "F.Cu")
-		(net "Net-(R24-Pad2)")
-		(uuid "f2b351ae-f640-41a7-b7e1-3919183ccb73")
 	)
 	(embedded_fonts no)
 )
