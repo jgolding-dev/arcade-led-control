@@ -1,0 +1,20 @@
+BasedOnStyle: LLVM
+IndentWidth: 4
+TabWidth: 4
+UseTab: Never
+ColumnLimit: 120
+
+# Keep opening braces '{' on the same line
+BreakBeforeBraces: Attach
+
+# Align consecutive '=' and variable names
+AlignConsecutiveAssignments: Consecutive
+AlignConsecutiveDeclarations: Consecutive
+
+# Keep single space inside { ... } initializer lists
+Cpp11BracedListStyle: true
+SpacesInBracedLists: true
+
+# Prevent packing multiple array elements onto the same wrapped line
+BinPackArguments: false
+BinPackParameters: false

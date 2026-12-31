@@ -5,9 +5,9 @@
 class InputParser {
 public:
     InputParser();
-    
+
     // feed bytes from UART
-    bool parseByte(uint8_t byte, InputPacket &packet);
+    bool parseByte(uint8_t byte, InputPacket& packet);
 
 private:
     enum State {
@@ -26,10 +26,9 @@ private:
 
     void reset();
 
-    bool validate(const InputPacket &packet);
-    bool invalidDirectionCombination(uint8_t joystick);
-    uint8_t crc8(const uint8_t* data, size_t len);
-    void printState();
+    bool        validate(const InputPacket& packet);
+    bool        invalidDirectionCombination(uint8_t joystick);
+    uint8_t     crc8(const uint8_t* data, size_t len);
+    void        printState();
     static void printHex8Label(const char* label, uint8_t value);
-
 };

@@ -1,28 +1,21 @@
 #include <volume_indicator.h>
 
-VolumeIndicator::VolumeIndicator(int brightness)
-    : _currentBrightness(brightness) {}
+VolumeIndicator::VolumeIndicator(int brightness) : _currentBrightness(brightness) {}
 
 // void VolumeIndicator::setup() {
-//      FastLED.addLeds<VOLUME_RING_LED_TYPE, VOLUME_RING_LED_PIN, VOLUME_LED_COLOR_ORDER>(_leds, VOLUME_RING_LED_COUNT);
+//      FastLED.addLeds<VOLUME_RING_LED_TYPE, VOLUME_RING_LED_PIN, VOLUME_LED_COLOR_ORDER>(_leds,
+//      VOLUME_RING_LED_COUNT);
 
 //      FastLED.setBrightness(_currentBrightness);
 // }
 
 void VolumeIndicator::setup() {
 
-    FastLED.addLeds<WS2812, VOLUME_RING_LED_PIN, GRB>(
-        _leds,
-        VOLUME_RING_LED_COUNT
-    ).setRgbw(RgbwDefault());
+    FastLED.addLeds<WS2812, VOLUME_RING_LED_PIN, GRB>(_leds, VOLUME_RING_LED_COUNT).setRgbw(RgbwDefault());
 
     FastLED.setBrightness(100);
 
-    fill_solid(
-        _leds,
-        VOLUME_RING_LED_COUNT,
-        CRGB::Red
-    );
+    fill_solid(_leds, VOLUME_RING_LED_COUNT, CRGB::Red);
 
     FastLED.show();
 }

@@ -5,8 +5,8 @@
 #include <led_layout.h>
 
 struct LedGroup {
-    const uint8_t* indices;
-    uint8_t count;
+    const uint8_t *indices;
+    uint8_t        count;
 };
 
 const LedGroup buttonMap[15] = {
@@ -23,7 +23,7 @@ const LedGroup buttonMap[15] = {
     {P2_SELECT_LEDs, 1},
     {P2_START_LEDs, 1},
     {HOME_LEDs, 1},
-    {EXTRA1_LEDs, 1}
+    {EXTRA1_LEDs, 1},
 };
 
 const LedGroup joystickMap[9] = {
@@ -35,5 +35,5 @@ const LedGroup joystickMap[9] = {
     {JOY_DOWN_LEFT_LEDs, 4},
     {JOY_LEFT_LEDs, 4},
     {JOY_UP_LEFT_LEDs, 4},
-    {JOY_BALLTOP_LEDs, 1}
+    {JOY_BALLTOP_LEDs, 1},
 };
