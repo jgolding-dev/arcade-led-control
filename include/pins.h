@@ -19,7 +19,7 @@
 #define PLAYER2_BUTTONS_DATA_PIN          26
 #define PLAYER2_JOY_DATA_PIN              22     
 
-#define REC_BUTTON_LED_PIN                6
+#define REC_BUTTON_LED_PIN                7
 #define P2_LS_MODE_PIN                    8
 #define P2_DP_MODE_PIN                    9
 #define P2_RS_MODE_PIN                    10
